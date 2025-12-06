@@ -5,3 +5,5 @@ insightface
 onnxruntime
 opencv-python-headless
 requests
+playsound
+edge_tts
